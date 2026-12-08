@@ -1,49 +1,17 @@
-<h2 align="center">Привет, я Женя 👋</h2>
-<p align="center"><b>Разработчица ботов и интеграций с фокусом на безопасность</b><br>
-Telegram- и VK-боты · интеграции с CRM · небольшие сайты · ИИ-агенты</p>
+<img src="photo.jpg" width="150" align="right" alt="Женя">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="aiogram">
-  <img src="https://img.shields.io/badge/VK_API-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK API">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/LLM_API-412991?style=flat-square&logo=openai&logoColor=white" alt="LLM API">
-</p>
+## Женя
 
----
+Занимаюсь информационной безопасностью и делаю ботов для Telegram и VK, интеграции с CRM и небольшие сайты. Беру заказы на фрилансе.
 
-### 🛡️ Безопасность прежде всего
+Чаще всего это бот для записи к мастеру или приёма заявок, магазин в Telegram с оплатой, закрытый канал по подписке. Могу связать сайт и мессенджеры с amoCRM, Битрикс24 или Google Таблицами, чтобы заявки сами попадали в воронку, или собрать лендинг с формой. Ещё настраиваю ИИ-агентов: например, чтобы бот отвечал клиентам по вашим документам или сам разбирал входящие заявки.
 
-Боты и интеграции работают с данными клиентов: телефонами, заказами, оплатами. Поэтому в каждом проекте:
+Из безопасности в каждый проект идут простые вещи. Ключи не лежат в коде, вебхуки проверяются, персональных данных хранится ровно столько, сколько нужно. После сдачи у вас остаётся инструкция: как запустить, где что лежит и как сменить доступы, если подрядчик поменяется.
 
-- токены и ключи не хранятся в коде, есть доступ по ролям и проверка входящих вебхуков;
-- персональные данные хранятся минимально и аккуратно, бэкапы настроены;
-- защита от спама и флуда, логи без утечек;
-- после сдачи остаётся инструкция: как запустить, где что лежит, как сменить ключи.
+Цену и срок называю до начала работы. Промежуточную версию показываю по ходу, её можно открыть и потыкать.
 
-### 🤖 Что делаю
+Стек: Python (aiogram, FastAPI), PostgreSQL, Docker, n8n, API языковых моделей.
 
-| | |
-|---|---|
-| **Боты для Telegram и VK** | запись к мастеру, приём заявок, каталоги и магазины, оплата и закрытые каналы, рассылки, админка для владельца |
-| **Интеграции с CRM** | amoCRM, Битрикс24, Google Таблицы: заявки с сайта и из ботов сразу попадают в воронку, уведомления менеджерам |
-| **Небольшие сайты** | лендинги, сайты-визитки и формы заявок с подключением к CRM и мессенджерам |
-| **ИИ-агенты и пайплайны** | консультант по вашим документам, обработка входящих заявок, автоматизация рутины на LLM |
+Демо-проекты, которые можно открыть и попробовать, будут выложены здесь.
 
-### ⚙️ Как работаю
-
-1. Разбираю задачу и честно называю срок и цену до начала работы.
-2. Показываю промежуточный результат: можно потрогать руками, а не ждать до конца.
-3. Сдаю с инструкцией и помогаю запустить на вашем сервере или хостинге.
-4. Остаюсь на связи после сдачи: правки и доработки.
-
-### 📂 Проекты
-
-Демо-боты и сервисы, которые можно открыть и потыкать, скоро появятся здесь.
-
-### 📬 Связаться
-
-<a href="mailto:meskorudnaae@gmail.com"><img src="https://img.shields.io/badge/Gmail-meskorudnaae@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+Telegram: [@zhenya780](https://t.me/zhenya780) · почта: [meskorudnaae@gmail.com](mailto:meskorudnaae@gmail.com)
